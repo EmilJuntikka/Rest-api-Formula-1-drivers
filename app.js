@@ -18,7 +18,7 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
 var mongoose = require('mongoose');
-mongoose.connect('mongodb+srv://emiljuntikka:CaAkwLoHa8TD4p0Y@cluster0.qoqvj.mongodb.net/drivers?retryWrites=true&w=majority&appName=Cluster0');
+mongoose.connect("here is my secret code for my DB");
 var db = mongoose.connection;
 db.on('error', console.error.bind(console, 'connection error:'));
 db.once('open', function (callback) {
